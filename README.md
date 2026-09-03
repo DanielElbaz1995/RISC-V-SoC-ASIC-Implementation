@@ -33,7 +33,7 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
 
 ---
 
-## Physical Silicon Layout (Cadence Innovus)
+## Physical Silicon Layout
 
 <p align="center">
   <img src="chip_layout.png" alt="RISC-V SoC Chip Layout" width="750"/>
