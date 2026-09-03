@@ -15,7 +15,7 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
 
 ---
 
-## 📊 Key Results & Design Metrics
+## Key Results & Design Metrics
 
 | Metric | Specification / Silicon Result |
 | :--- | :--- |
@@ -33,7 +33,7 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
 
 ---
 
-## 🖼️ Physical Silicon Layout (Cadence Innovus)
+## Physical Silicon Layout (Cadence Innovus)
 
 <p align="center">
   <img src="chip_layout.png" alt="RISC-V SoC Chip Layout" width="750"/>
@@ -43,7 +43,7 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
 
 ---
 
-## 🏛️ SoC Architecture & Subsystems
+## SoC Architecture & Subsystems
 
 ```text
 +-----------------------------------------------------------------------------------+
@@ -88,7 +88,7 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
 
 ---
 
-## ⚙️ ASIC Implementation Flow
+## ASIC Implementation Flow
 
 ```text
    C Application (apps/)
@@ -127,7 +127,7 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
 
 ---
 
-## 🎓 Author & Attribution
+## Author & Attribution
 
 * **Engineering Implementation:** **Daniel Elbaz**
 * **Academic Framework:** Advanced Digital VLSI Design — **Bar-Ilan University (EnICS Labs)**.
