@@ -108,7 +108,7 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
       └── Post-Route Timing Optimization
             |
             v
-   Signoff & Tape-Out Ready    ---> GDSII, Post-Route Netlist, SDF, Timing/DRC Reports
+         Signoff  ---> GDSII, Post-Route Netlist, SDF, Timing/DRC Reports
 ```
 
 ### 1. Logic Synthesis (`Cadence Genus`)
