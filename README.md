@@ -11,7 +11,7 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
 
 > [!NOTE]
 > **Foundry NDA & Intellectual Property Notice:**  
-> Due to strict commercial Non-Disclosure Agreements (NDAs) covering TSMC PDK technology files and ARM Physical IP (.lib / LEF / QRC techfiles), proprietary setup files and raw databases are maintained in a **Private Repository**. Access to full implementation scripts, timing logs, and testbenches can be granted to engineering recruiters and technical interviewers upon direct request.
+> Due to strict commercial Non-Disclosure Agreements (NDAs) covering TSMC PDK technology files and ARM Physical IP (.lib / LEF / QRC techfiles), proprietary setup files and raw databases are maintained in a **Private Repository**. Access to full implementation scripts, timing logs, and testbenches can be granted upon direct request.
 
 ---
 
