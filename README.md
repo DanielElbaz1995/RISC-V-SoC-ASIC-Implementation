@@ -33,6 +33,16 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
 
 ---
 
+## 🖼️ Physical Silicon Layout (Cadence Innovus)
+
+<p align="center">
+  <img src="chip_layout.png" alt="RISC-V SoC Chip Layout" width="750"/>
+  <br>
+  <em>Figure: Complete 1600µm × 1250µm Tapeout-Ready GDSII Floorplan & Routed Layout with I/O Ring and 3 Embedded SRAM Macros.</em>
+</p>
+
+---
+
 ## 🏛️ SoC Architecture & Subsystems
 
 ```text
