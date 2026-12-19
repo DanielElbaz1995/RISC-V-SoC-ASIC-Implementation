@@ -123,7 +123,7 @@ The project spans the full silicon design cycle: embedded C compilation, RTL sim
 * **Power Distribution Network (PDN):** Structured global Power & Ground mesh using upper metal layers ($M_8/M_9$ power stripes, $M_1/M_2$ standard cell rails).
 * **Clock Tree Synthesis (CTS):** Generated balanced clock tree distribution using `clock_opt_design` to minimize clock insertion delay and control clock skew across registers and memory macros.
 * **Routing & Optimization:** Performed concurrent timing and DRC-driven detailed routing using `route_opt_design`, resolving all signal integrity (SI), crosstalk, and transition violations.
-* **Signoff & DRC Verification:** Inserted decoupling capacitors (DECAP) and boundary filler cells; executed design rule checks (DRC) and connectivity verification to achieve tapeout-ready GDSII signoff.
+* **Signoff & DRC Verification:** Inserted boundary filler cells instead of decoupling capacitors (DECAP); executed design rule checks (DRC) and connectivity verification to achieve tapeout-ready GDSII signoff.
 
 ---
 
